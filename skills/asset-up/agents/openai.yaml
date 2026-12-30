@@ -1,0 +1,4 @@
+interface:
+  display_name: "Asset Up"
+  short_description: "Improve and verify game assets in context"
+  default_prompt: "Use $asset-up to inspect my game, improve the requested assets, and report each verified result."

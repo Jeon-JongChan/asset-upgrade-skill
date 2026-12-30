@@ -1,0 +1,27 @@
+# Pipelines
+
+Open only the relevant pages. Each row lists techniques, an action and its check. Start with one shared baseline and finish with one integrated review.
+
+- [Art direction](pipelines/art.md)
+- [2D characters, props and pixels](pipelines/sprite.md)
+- [2D scenery and maps](pipelines/tile.md)
+- [3D characters and creatures](pipelines/character.md)
+- [3D props, vehicles and weapons](pipelines/prop.md)
+- [Materials and baking](pipelines/material.md)
+- [World and level design](pipelines/world.md)
+- [Terrain, vegetation and shores](pipelines/terrain.md)
+- [Architecture and set dressing](pipelines/environment.md)
+- [3D lighting and shadows](pipelines/lighting.md)
+- [2D lighting](pipelines/light2d.md)
+- [Sky and weather](pipelines/weather.md)
+- [Shaders and post-processing](pipelines/shader.md)
+- [Animation and rigging](pipelines/animation.md)
+- [Combat and magic VFX](pipelines/vfx.md)
+- [Game feel and hit feedback](pipelines/combat.md)
+- [Camera](pipelines/camera.md)
+- [HUD, menus and accessibility](pipelines/ui.md)
+- [Game audio](pipelines/audio.md)
+- [Progression and rewards](pipelines/gameplay.md)
+- [NPC behavior and physics](pipelines/npc.md)
+- [Streaming and frame cost](pipelines/performance.md)
+- [Multiplayer presentation](pipelines/network.md)
